@@ -1,3 +1,5 @@
+Consolidated into github.com/PaulRaspey/uahp. Archived for history; tags remain browsable.
+
 # UAHP Beacon Protocol
 
 **The signal that connects all five layers into one living network.**
